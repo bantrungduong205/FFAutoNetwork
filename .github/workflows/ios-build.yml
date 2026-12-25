@@ -1,6 +1,9 @@
 name: Build iOS IPA
 
-'on':
+on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
@@ -8,18 +11,14 @@ permissions:
 
 jobs:
   build:
-    name: Check iOS project
     runs-on: macos-latest
 
     steps:
-      - name: Checkout source
+      - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Show project files
+      - name: Check files
         run: |
-          echo "Checking source files"
-          find . -maxdepth 4 -type f
-
-      - name: Check Xcode project
-        run: |
+          ls -la
+          ls -la FFAutoNetwork.xcodeproj
           xcodebuild -list -project FFAutoNetwork.xcodeproj
