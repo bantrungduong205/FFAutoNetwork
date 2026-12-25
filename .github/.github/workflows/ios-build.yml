@@ -1,3 +1,4 @@
+
 name: Build iOS IPA
 
 on:
@@ -5,12 +6,16 @@ on:
 
 jobs:
   build:
+    name: Check iOS project
     runs-on: macos-latest
+
     steps:
-      - name: Checkout
+      - name: Download source code
         uses: actions/checkout@v4
 
-      - name: Check project
+      - name: Check project files
         run: |
-          find . -maxdepth 3 -type f
+          echo "Checking project files..."
+          ls -la
+          echo "Checking Xcode project..."
           xcodebuild -list -project FFAutoNetwork.xcodeproj
