@@ -1,13 +1,16 @@
 name: Build iOS IPA
+
 on:
   workflow_dispatch:
+
 jobs:
   build:
     runs-on: macos-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
- - name: Check project
+
+      - name: Check project
         run: |
           echo "Checking project..."
           ls -la
