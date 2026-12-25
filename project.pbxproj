@@ -1,0 +1,26 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  A10000000000000000000001 = {isa = PBXBuildFile; fileRef = A10000000000000000000011; };
+  A10000000000000000000002 = {isa = PBXBuildFile; fileRef = A10000000000000000000012; };
+  A10000000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FFAutoNetworkApp.swift; sourceTree = "<group>"; };
+  A10000000000000000000012 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+  A10000000000000000000013 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+  A10000000000000000000014 = {isa = PBXFileReference; lastKnownFileType = wrapper.application; path = FFAutoNetwork.app; sourceTree = BUILT_PRODUCTS_DIR; };
+  A10000000000000000000020 = {isa = PBXGroup; children = (A10000000000000000000011, A10000000000000000000012, A10000000000000000000013, A10000000000000000000021,); sourceTree = "<group>"; };
+  A10000000000000000000021 = {isa = PBXGroup; children = (A10000000000000000000014,); name = Products; sourceTree = "<group>"; };
+  A10000000000000000000030 = {isa = PBXNativeTarget; buildConfigurationList = A10000000000000000000040; buildPhases = (A10000000000000000000050,); buildRules = (); dependencies = (); name = FFAutoNetwork; productName = FFAutoNetwork; productReference = A10000000000000000000014; productType = "com.apple.product-type.application"; };
+  A10000000000000000000031 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600;}; buildConfigurationList = A10000000000000000000041; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; mainGroup = A10000000000000000000020; productRefGroup = A10000000000000000000021; projectDirPath = ""; projectRoot = ""; targets = (A10000000000000000000030,); };
+  A10000000000000000000040 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000060, A10000000000000000000061,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  A10000000000000000000041 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000062, A10000000000000000000063,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  A10000000000000000000050 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001, A10000000000000000000002,); runOnlyForDeploymentPostprocessing = 0; };
+  A10000000000000000000060 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.example.FFAutoNetwork; PRODUCT_NAME = "$(TARGET_NAME)"; INFOPLIST_FILE = Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Debug; };
+  A10000000000000000000061 = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_BUNDLE_IDENTIFIER = com.example.FFAutoNetwork; PRODUCT_NAME = "$(TARGET_NAME)"; INFOPLIST_FILE = Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Release; };
+  A10000000000000000000062 = {isa = XCBuildConfiguration; buildSettings = { }; name = Debug; };
+  A10000000000000000000063 = {isa = XCBuildConfiguration; buildSettings = { }; name = Release; };
+ };
+ rootObject = A10000000000000000000031;
+}
